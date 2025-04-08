@@ -37,4 +37,4 @@ You liked Also:     1.  [Clash of Kings](https://oneapks.com/apps/clash-of%20-ki
 
                                    2. Brawl Stars](https://oneapks.com/apps/brawl-stars)
 
-Rate
+Visit Website: https://oneapks.com/apps/clash-royale
